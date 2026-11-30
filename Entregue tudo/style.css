@@ -12,3 +12,8 @@ body{
     margin: auto;
     border-radius: 10%;
 }
+footer{
+    background-color: rgba(34, 34, 149, 0.908);
+    height: 300px;
+    width: 100%;
+}
